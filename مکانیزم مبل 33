@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مکانیزم مبل ۳۳</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-color: #0f1c2e;
+      color: #fff;
+      direction: rtl;
+    }
+    header {
+      background-color: #14263f;
+      padding: 20px;
+      text-align: center;
+    }
+    .logo {
+      max-width: 100px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0;
+      color: #00bfff;
+    }
+    nav {
+      background-color: #1e2f4d;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 10px;
+      font-weight: bold;
+    }
+    .hero {
+      background-color: #1a2a3f;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 32px;
+      color: #ffd700;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #ccc;
+    }
+    .cta-button {
+      background-color: #00bfff;
+      color: #fff;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    .products {
+      padding: 40px 20px;
+      background-color: #14263f;
+    }
+    .products h2 {
+      text-align: center;
+      color: #ffd700;
+      margin-bottom: 30px;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product-card {
+      background-color: #1e2f4d;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+    }
+    .product-card img {
+      max-width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .product-card h3 {
+      color: #ffd700;
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    .product-card p {
+      font-size: 14px;
+      color: #ccc;
+    }
+    .product-card button {
+      background-color: #00bfff;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    footer {
+      background-color: #0f1c2e;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://via.placeholder.com/100x100?text=Logo" alt="لوگو" class="logo">
+    <h1>مکانیزم مبل ۳۳</h1>
+  </header>
+
+  <nav>
+    <a href="#">خانه</a>
+    <a href="#">محصولات</a>
+    <a href="#">دسته‌بندی‌ها</a>
+    <a href="#">تماس با ما</a>
+    <a href="#">درباره ما</a>
+  </nav>
+
+  <section class="hero">
+    <h2>فروش تخصصی یراق و مکانیزم مبل</h2>
+    <p>انواع جک، لولا، پایه، مکانیزم تخت‌خواب‌شو با کیفیت صنعتی و قیمت مناسب</p>
+    <button class="cta-button">مشاهده محصولات</button>
+  </section>
+
+  <section class="products">
+    <h2>محصولات فروشگاه</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+1" alt="ست پیچ و براکت فلزی">
+        <h3>ست پیچ و براکت فلزی L شکل</h3>
+        <p>مناسب برای اتصال مکانیزم‌های متحرک یا تنظیم‌پذیر</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+2" alt="مکانیزم پشتی دو حالته">
+        <h3>مکانیزم پشتی دو حالته مبل</h3>
+        <p>قابلیت تنظیم زاویه پشتی در دو حالت</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+3" alt="مفصل فلزی دو بازو">
+        <h3>مفصل فلزی دو بازو با محور مرکزی</h3>
+        <p>اتصال قطعات متحرک با زاویه دلخواه</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+4" alt="براکت زاویه‌دار">
+        <h3>براکت زاویه‌دار قابل تنظیم</h3>
+        <p>مناسب برای پنل‌های تاشو یا قاب‌های قابل تنظیم</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+5" alt="مکانیزم فنری دو صفحه‌ای">
+        <h3>مکانیزم فنری دو صفحه‌ای</h3>
+        <p>حرکت کنترل‌شده و جذب ضربه در سازه‌های صنعتی</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+6" alt="فلکشر بیرینگ">
+        <h3>فلکشر بیرینگ صنعتی</h3>
+        <p>حرکت دقیق و نرم در مکانیزم‌های حساس</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+7" alt="قفل صنعتی سنگین">
+        <h3>قفل صنعتی سنگین</h3>
+        <p>مناسب برای بستن پنل‌ها و قطعات متحرک</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x150?text=Product+8" alt="ست فنری با نوار منحنی">
+        <h3>ست فنری با نوار منحنی</h3>
+        <p>انعطاف‌پذیری و پایداری در سازه‌های مهندسی</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © تمامی حقوق محفوظ است - مکانیزم مبل ۳۳
+  </footer>
+
+</body>
+</html>
+<section class="contact" style="background-color:#1a2a3f; padding:40px 20px;">
+  <h2 style="text-align:center; color:#ffd700;">تماس با ما</h2>
+  <div style="max-width:600px; margin:auto; text-align:right; color:#ccc;">
+    <p>📞 شماره تماس: <a href="tel:09123966062" style="color:#00bfff;">09123966062</a></p>
+    <p>📧 ایمیل: <a href="mailto:info@mekanizm33.ir" style="color:#00bfff;">info@mekanizm33.ir</a></p>
+    <form style="margin-top:30px;">
+      <label>نام شما:</label><br>
+      <input type="text" style="width:100%; padding:10px; margin:10px 0; border-radius:6px; border:none;"><br>
+      <label>ایمیل:</label><br>
+      <input type="email" style="width:100%; padding:10px; margin:10px 0; border-radius:6px; border:none;"><br>
+      <label>پیام شما:</label><br>
+      <textarea rows="5" style="width:100%; padding:10px; margin:10px 0; border-radius:6px; border:none;"></textarea><br>
+      <button type="submit" style="background-color:#ffd700; color:#000; padding:10px 20px; border:none; border-radius:6px; font-weight:bold;">ارسال پیام</button>
+    </form>
+  </div>
+</section>
